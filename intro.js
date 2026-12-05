@@ -1,0 +1,1 @@
+console.log("James Onyango," + " 27 yrs old," + " Javascript.");
